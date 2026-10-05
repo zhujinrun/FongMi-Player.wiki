@@ -1,4 +1,5 @@
 Welcome to the FongMi-Player wiki!
+# 食用步骤
 
 ## 1.接受用户协议
 <img width="997" height="638" alt="1" src="https://github.com/user-attachments/assets/209ee271-be57-49c4-b1f1-a26c6f0f809f" />
